@@ -52,5 +52,11 @@ mylist.clear()
 print(mylist)
 
 
+mylist.pop()
+
+print(mylist)
+
+
+print(mylist)
 
 
